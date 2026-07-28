@@ -1,0 +1,9 @@
+language: c
+
+os: linux
+dist: noble
+arch: arm64
+
+script:
+  - echo "Testing ARM64"
+  - uname -a
